@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>輕鬆等公車 使用支援</title>
+<style>
+  :root { --bg:#E6EEF8; --card:#fff; --ink:#1B2433; --soft:#5B6880; --rule:#DCE4F0; --pole:#2F5FD0; --route:#FFD54A; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0E1524; --card:#19223A; --ink:#E8EDF7; --soft:#9AA6BF; --rule:#2A3555; --pole:#3D6BE3; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.75; font-size:16px; }
+  main { max-width:720px; margin:0 auto; padding:24px 16px 48px; }
+  header { background:var(--pole); color:#fff; border-radius:18px; padding:24px; display:flex; gap:16px; align-items:center; }
+  header img { width:64px; height:64px; border-radius:16px; flex:none; }
+  header h1 { margin:0; font-size:24px; line-height:1.3; }
+  header p { margin:4px 0 0; opacity:.9; font-size:14px; }
+  section { background:var(--card); border-radius:18px; padding:20px 22px; margin-top:14px; }
+  h2 { font-size:18px; margin:0 0 8px; }
+  ul { padding-left:1.2em; margin:8px 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); vertical-align:top; }
+  th { color:var(--soft); font-weight:600; }
+  code { background:var(--bg); padding:1px 6px; border-radius:6px; font-size:14px; word-break:break-all; }
+  a { color:var(--pole); }
+  .soft { color:var(--soft); }
+  footer { text-align:center; color:var(--soft); font-size:13px; margin-top:24px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../icon.png" alt="">
+    <div>
+      <h1>輕鬆等公車 使用支援</h1>
+      <p>最後更新：2026 年 12 月 28 日　｜　開發者：Manta Labs</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>時間到了，倒數沒有出現</h2>
+    <p><strong>Android</strong></p>
+    <ul>
+      <li>打開 App →「個人設定 → 必要設定」，每一項都要打勾：通知、鬧鐘與提醒、電池不受限制。</li>
+      <li>剛重開機時，要先解鎖一次手機，倒數才會開始。</li>
+      <li>有些手機會自動關掉背景 App。App 會顯示「倒數被手機關掉了」，按「繼續倒數」就能接著跑；電池設成不受限制可以減少這種情況。</li>
+    </ul>
+    <p><strong>iPhone</strong></p>
+    <ul>
+      <li>打開 App →「個人設定 → 必要設定」，確認通知和即時動態都有打開。</li>
+      <li>iOS 26 以上，倒數會自動出現在鎖定畫面；較舊的 iOS 會先跳通知，點一下就開始。</li>
+      <li>iPhone 只能先排好最近幾次倒數。好幾天沒打開 App 時，會改成跳通知，點一下就開始；打開一次 App 就會重新排好。</li>
+      <li>鎖定畫面上的時間不會一直自己跳動，點「更新」會查最新的到站時間。這是 iPhone 系統的限制。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>顯示「暫時抓不到」或「資料沒有更新」</h2>
+    <p>到站時間來自政府公開資料，偶爾會中斷。App 每 20 秒會自動再試，恢復後就會顯示。先確認手機有網路；其他 App 能上網、只有公車資料抓不到時，多半是政府資料暫停更新。</p>
+  </section>
+
+  <section>
+    <h2>找不到我的公車或站牌</h2>
+    <ul>
+      <li>目前只支援臺北市、新北市的公車，不含捷運、客運和其他縣市。</li>
+      <li>站牌名稱以政府資料為準，可以改用「找路線」輸入號碼，再從整條路線找站牌。</li>
+      <li>同一個站名可能有好幾支站牌，請用「往哪裡」確認方向。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>國定假日</h2>
+    <p>打開「國定假日不提醒」後，放假的日子會自動跳過，補班日照常提醒。假日依行政院人事行政總處的辦公日曆表，臨時停班停課（例如颱風假）不會自動跳過。</p>
+  </section>
+
+  <section>
+    <h2>訂閱</h2>
+    <ul>
+      <li>換手機：登入同一個商店帳號，訂閱會自動恢復。沒有的話，到「個人設定 → 訂閱方案」按「恢復購買」。</li>
+      <li>Android 和 iPhone 的訂閱不能互通，由各自的商店管理。</li>
+      <li>取消：Android 在 Google Play 的「付款與訂閱」，iPhone 在「設定 → 你的名字 → 訂閱項目」。取消後可以用到期滿。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>聯絡我們</h2>
+    <p>寫信到 <a href="mailto:justin19991202@gmail.com">justin19991202@gmail.com</a>。回報問題時，附上 App 裡「個人設定 → 問題回報」複製出來的紀錄，會比較快找到原因。</p>
+  </section>
+
+  <footer>
+    <a href="../privacy/">隱私權政策</a>　<a href="../terms/">使用條款</a>　<a href="../support/">使用支援</a><br>
+    © 2026 Manta Labs
+  </footer>
+</main>
+</body>
+</html>
