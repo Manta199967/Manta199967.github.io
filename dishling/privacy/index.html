@@ -9,7 +9,7 @@
 </head>
 <body>
 <main>
-<header><img src="../icon.png" alt=""><div><h1>Dishling 隱私權政策</h1><p>開發者 Manta Labs，2026 年 12 月 31 日更新</p></div></header>
+<header><img src="../icon.png" alt=""><div><h1>Dishling 隱私權政策</h1><p>開發者 Manta Labs，2027 年 1 月 1 日更新</p></div></header>
 <div class="sheet">
 <div class="key">
 <p>Dishling 把你拍的外語菜單翻譯成看得懂的菜單。這一頁說明過程中會用到哪些資料、交給誰，以及怎麼刪除。</p>
@@ -18,8 +18,8 @@
 
 <h2>我們保存在雲端的資料</h2>
 <dl>
-<dt>Google 帳號的基本資料</dt>
-<dd>登入時由 Google 提供的 Email、名稱、大頭貼網址和帳號編號，用來認得你的帳號。我們拿不到你的 Google 密碼。</dd>
+<dt>登入帳號的基本資料</dt>
+<dd>登入時由 Google 或 Apple 提供的 Email、名稱和帳號編號，Google 還會提供大頭貼網址。這些資料用來認得你的帳號。用 Apple 登入時，你可以選擇隱藏 Email，我們只會收到轉寄用的地址。我們拿不到你的 Google 或 Apple 密碼。</dd>
 <dt>暱稱</dt>
 <dd>你在 App 裡設定的名稱，一起點餐時會顯示給同桌的人。</dd>
 <dt>翻譯好的菜單</dt>
@@ -33,7 +33,7 @@
 </dl>
 
 <h2>菜單照片</h2>
-<p>你按下辨識後，照片會經過我們的伺服器傳給 OpenAI 讀取文字。我們的伺服器處理完就不保留照片，雲端只存翻譯後的文字。拍照時請避開人臉、信用卡或其他私人資料。</p>
+<p>第一次辨識前，App 會先問你是否同意把照片傳給 OpenAI；不同意就不會傳送。你可以隨時在「帳戶」頁的「照片傳給 OpenAI 的同意」撤回。同意後，你每次按下辨識，照片會經過我們的伺服器傳給 OpenAI 讀取文字。我們的伺服器處理完就不保留照片，雲端只存翻譯後的文字。拍照時請避開人臉、信用卡或其他私人資料。</p>
 <p>手機裡會暫存這次用餐的照片，讓你對照原菜單。</p>
 
 <h2>只留在你手機裡的資料</h2>
@@ -47,6 +47,8 @@
 <dl>
 <dt>Google（Firebase 與 Google Cloud）</dt>
 <dd>負責登入、資料庫和伺服器。伺服器會自動留下連線時間、IP 位址等系統紀錄，用來排除故障和維護安全。請參考 <a href="https://firebase.google.com/support/privacy">Firebase 的隱私說明</a>。</dd>
+<dt>Apple</dt>
+<dd>你選擇用 Apple 登入時，負責確認你的身分。刪除帳號時，我們會請 Apple 取消這項登入授權。請參考 <a href="https://www.apple.com/tw/legal/privacy/data/zh-tw/sign-in-with-apple/">Apple 的說明</a>。</dd>
 <dt>OpenAI</dt>
 <dd>負責讀取菜單照片、翻譯和撰寫料理介紹。我們不會傳送你的姓名、Email 或忌口設定。依 OpenAI 的說明，透過 API 傳送的資料預設不會用來訓練模型；為了偵測濫用，內容最多可能保留 30 天，法律要求時可能更久。請參考 <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI 的資料說明</a>。</dd>
 </dl>
@@ -64,7 +66,7 @@
 <p>雲端資料會保存到你刪除帳號為止。你可以在 App 的「帳戶」頁最下方選「刪除帳號」，或到<a href="../delete-account/">刪除帳號的網頁</a>提出申請。</p>
 <p>刪除後只會留下兩種不含姓名和 Email 的紀錄：</p>
 <ul>
-<li>已用掉幾張免費照片額度、是否用過料理介紹和發起共點的試用，和一組由 Google 帳號編號換算出來、無法直接還原的代碼。用途是避免重複領取免費額度。</li>
+<li>已用掉幾張免費照片額度、是否用過料理介紹和發起共點的試用、刪除當天送出辨識的次數，和一組由 Google 或 Apple 帳號編號換算出來、無法直接還原的代碼。用途是避免重複領取免費額度和規避每日上限。</li>
 <li>前面提到的 AI 用量統計。</li>
 </ul>
 <p>Google 的系統紀錄和備份會依 Google 的時程清除。</p>
@@ -84,7 +86,7 @@
 <h2>聯絡我們</h2>
 <p>Manta Labs，<a href="mailto:justin19991202@gmail.com">justin19991202@gmail.com</a></p>
 </div>
-<footer>© 2026 Manta Labs</footer>
+<footer>© 2027 Manta Labs</footer>
 </main>
 </body>
 </html>
