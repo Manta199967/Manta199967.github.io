@@ -9,7 +9,7 @@
 </head>
 <body>
 <main>
-<header><img src="../icon.png" alt=""><div><h1>Dishling 隱私權政策</h1><p>開發者 Manta Labs，2027 年 1 月 1 日更新</p></div></header>
+<header><img src="../icon.png" alt=""><div><h1>Dishling 隱私權政策</h1><p>開發者 Manta Labs，2027 年 1 月 2 日更新</p></div></header>
 <div class="sheet">
 <div class="key">
 <p>Dishling 把你拍的外語菜單翻譯成看得懂的菜單。這一頁說明過程中會用到哪些資料、交給誰，以及怎麼刪除。</p>
@@ -28,6 +28,8 @@
 <dd>共用的菜單、每個人的暱稱和選了哪些餐點。只有同一桌的人看得到。一桌最多開放 12 小時，之後就不能再查看或加入，但紀錄會留到主揪刪除帳號為止。</dd>
 <dt>使用量與會員狀態</dt>
 <dd>用掉的免費張數、試用用在哪道菜和哪一桌、每天的使用量和會員到期日，用來計算額度和防止濫用。</dd>
+<dt>會員購買紀錄</dt>
+<dd>在 iPhone 購買會員時，Apple 會給我們購買編號、方案、時間，以及有沒有退款。我們用它開通會員、恢復購買和處理退款。付款由 Apple 處理，我們拿不到你的信用卡或付款資料。</dd>
 <dt>AI 用量統計</dt>
 <dd>每次使用 AI 功能的時間、功能種類、試用或會員、頁數、處理量、估算成本、成功或錯誤代碼，以及重看料理介紹的次數。紀錄附有一組由帳號換算出來的代碼，用來分辨是不是同一次辨識；不含你的姓名、Email 或菜單內容。我們用它控制成本和改善功能。</dd>
 </dl>
@@ -48,7 +50,7 @@
 <dt>Google（Firebase 與 Google Cloud）</dt>
 <dd>負責登入、資料庫和伺服器。伺服器會自動留下連線時間、IP 位址、照片大小和處理時間等系統紀錄，用來排除故障和維護安全。Google 的登入元件也可能收集裝置識別碼和使用資料，並從 IP 位址推估大略地區，用來防止詐騙和分析登入服務。請參考 <a href="https://firebase.google.com/support/privacy">Firebase 的隱私說明</a>。</dd>
 <dt>Apple</dt>
-<dd>你選擇用 Apple 登入時，負責確認你的身分。刪除帳號時，我們會請 Apple 取消這項登入授權。請參考 <a href="https://www.apple.com/tw/legal/privacy/data/zh-tw/sign-in-with-apple/">Apple 的說明</a>。</dd>
+<dd>你選擇用 Apple 登入時，負責確認你的身分。刪除帳號時，我們會請 Apple 取消這項登入授權。你在 iPhone 購買會員時，也由 Apple 收款和處理退款；我們會交給 Apple 一組由帳號換算出來、不含姓名和 Email 的代碼，用來確認是哪個帳號買的。請參考 <a href="https://www.apple.com/tw/legal/privacy/data/zh-tw/sign-in-with-apple/">Apple 的說明</a>。</dd>
 <dt>OpenAI</dt>
 <dd>負責讀取菜單照片、翻譯和撰寫料理介紹。除了照片，打開料理介紹或翻譯菜單說明時，也會傳送菜名、菜單上的文字、旅遊國家和語言；加入朋友的共點後打開料理介紹也一樣。我們不會傳送你的姓名、Email 或忌口設定。依 OpenAI 的說明，透過 API 傳送的資料預設不會用來訓練模型；為了偵測濫用，內容最多可能保留 30 天，法律要求時可能更久。請參考 <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI 的資料說明</a>。</dd>
 </dl>
@@ -65,10 +67,11 @@
 
 <h2>保存多久、怎麼刪除</h2>
 <p>雲端資料會保存到你刪除帳號為止。你可以在 App 的「帳戶」頁最下方選「刪除帳號」，或到<a href="../delete-account/">刪除帳號的網頁</a>提出申請。</p>
-<p>刪除後只會留下三種不含姓名和 Email 的紀錄：</p>
+<p>刪除後只會留下四種不含姓名和 Email 的紀錄：</p>
 <ul>
 <li>已用掉幾張免費照片額度、是否用過料理介紹和發起共點的試用、開始試用的日期、刪除當天送出辨識的次數，和一組由 Google 或 Apple 帳號編號換算出來、無法直接還原的代碼。用途是避免重複領取免費額度和規避每日上限。</li>
 <li>前面提到的 AI 用量統計。</li>
+<li>會員購買紀錄：購買編號、方案、時間和退款狀態，不再連到你的帳號。用途是避免同一筆購買重複使用。</li>
 <li>你在別人那一桌點過、已經併入整桌點餐的餐點數量，不會標示是誰點的。主揪刪除帳號時會一起刪除。</li>
 </ul>
 <p>Google 的系統紀錄和備份會依 Google 的時程清除。</p>
